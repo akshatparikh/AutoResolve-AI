@@ -1,0 +1,89 @@
+timestamp,message
+08:37.7,"2026-05-13T18:08:37.531Z	471cd934-89b7-4ae3-bb2a-c34e47803eba	fail	System.AggregateException: One or more errors occurred. ( - The given key 'TrackingNo' was not present in the dictionary.)
+ ---> System.Exception:  - The given key 'TrackingNo' was not present in the dictionary.
+   at Test.IT.DynamoDbStreamProcessor.Implementation.SqsMessageSender.Send(Message message, ILambdaContext context) in /home/vsts/work/r1/a/_DataPipelineBuild/DataPipeline/Test.IT.DynamoDbStreamProcessor/Test.IT.DynamoDbStreamProcessor/Implementation/SqsMessageSender.cs:line 79
+   at Test.IT.DynamoDbStreamProcessor.Implementation.MessageManager.Transmit(Message message, ILambdaContext context) in /home/vsts/work/r1/a/_DataPipelineBuild/DataPipeline/Test.IT.DynamoDbStreamProcessor/Test.IT.DynamoDbStreamProcessor/Implementation/MessageManager.cs:line 19
+   --- End of inner exception stack trace ---
+   at System.Threading.Tasks.Task.ThrowIfExceptional(Boolean includeTaskCanceledExceptions)
+   at System.Threading.Tasks.Task`1.GetResultCore(Boolean waitCompletionNotification)
+   at Test.IT.DynamoDbStreamProcessor.Function.FunctionHandler(DynamoDBEvent dynamoEvent, ILambdaContext context) in /home/vsts/work/r1/a/_DataPipelineBuild/DataPipeline/Test.IT.DynamoDbStreamProcessor/Test.IT.DynamoDbStreamProcessor/Function.cs:line 54
+   at Amazon.Lambda.RuntimeSupport.Bootstrap.UserCodeLoader.Invoke(Stream lambdaData, ILambdaContext lambdaContext, Stream outStream) in /src/Repo/Libraries/src/Amazon.Lambda.RuntimeSupport/Bootstrap/UserCodeLoader.cs:line 148
+   at Amazon.Lambda.RuntimeSupport.HandlerWrapper.<>c__DisplayClass8_0.<GetHandlerWrapper>b__0(InvocationRequest invocation) in /src/Repo/Libraries/src/Amazon.Lambda.RuntimeSupport/Bootstrap/HandlerWrapper.cs:line 55
+   at Amazon.Lambda.RuntimeSupport.LambdaBootstrap.InvokeOnceAsync(CancellationToken cancellationToken) in /src/Repo/Libraries/src/Amazon.Lambda.RuntimeSupport/Bootstrap/LambdaBootstrap.cs:line 237
+"
+08:37.5,"2026-05-13T18:08:37.531Z	471cd934-89b7-4ae3-bb2a-c34e47803eba	info	One or more errors occurred. ( - The given key 'TrackingNo' was not present in the dictionary.)
+"
+08:28.8,"2026-05-13T18:08:28.791Z	de758dcf-3dd4-5586-a558-efb1fd87afc9	info	Error getting Sales order tracking table :ExpressionAttributeValues contains invalid key: Syntax error; key: "":v_Tracking No""
+"
+08:28.1,"2026-05-13T18:08:28.124Z	b4f201db-0c03-5939-beb5-63a5cc572d77	info	Error getting Sales order tracking table :No item(s) found in _SALES_ORDER_TRACKING_LOG table with Tracking No = .
+"
+08:26.8,"2026-05-13T18:08:26.844Z	be1c8aa7-2aa5-5e0d-9c9f-e8d9eaffd526	info	Error getting Sales order tracking table :No item(s) found in _SALES_ORDER_TRACKING_LOG table with Tracking No = .
+"
+08:22.2,"2026-05-13T18:08:22.191Z	836f7b86-204a-5c75-b392-19f8e01a43a7	info	Error getting Sales order tracking table :ExpressionAttributeValues contains invalid key: Syntax error; key: "":v_Tracking No""
+"
+08:11.8,"2026-05-13T18:08:11.844Z	3b6db80c-9b54-57a8-a805-da725b1783e6	info	Error getting Sales order tracking table :ExpressionAttributeValues contains invalid key: Syntax error; key: "":v_Tracking No""
+"
+08:11.3,"2026-05-13T18:08:11.336Z	134ffdbb-59b2-552a-bbc0-9fc5998fc440	info	Error getting Sales order tracking table :ExpressionAttributeValues contains invalid key: Syntax error; key: "":v_Tracking No""
+"
+07:58.2,"2026-05-13T18:07:58.212Z	8aaa210b-6820-5140-9c36-4375a81221ec	info	Error getting Sales order tracking table :No item(s) found in _SALES_ORDER_TRACKING_LOG table with Tracking No = .
+"
+07:56.7,"2026-05-13T18:07:56.740Z	e23a6ca7-705e-5578-ad28-0ed9b07428ab	info	Error getting Sales order tracking table :ExpressionAttributeValues contains invalid key: Syntax error; key: "":v_Tracking No""
+"
+07:37.5,"2026-05-13T18:07:37.530Z	471cd934-89b7-4ae3-bb2a-c34e47803eba	fail	System.AggregateException: One or more errors occurred. ( - The given key 'TrackingNo' was not present in the dictionary.)
+ ---> System.Exception:  - The given key 'TrackingNo' was not present in the dictionary.
+   at Test.IT.DynamoDbStreamProcessor.Implementation.SqsMessageSender.Send(Message message, ILambdaContext context) in /home/vsts/work/r1/a/_DataPipelineBuild/DataPipeline/Test.IT.DynamoDbStreamProcessor/Test.IT.DynamoDbStreamProcessor/Implementation/SqsMessageSender.cs:line 83
+   at Test.IT.DynamoDbStreamProcessor.Implementation.MessageManager.Transmit(Message message, ILambdaContext context) in /home/vsts/work/r1/a/_DataPipelineBuild/DataPipeline/Test.IT.DynamoDbStreamProcessor/Test.IT.DynamoDbStreamProcessor/Implementation/MessageManager.cs:line 20
+   --- End of inner exception stack trace ---
+   at System.Threading.Tasks.Task.ThrowIfExceptional(Boolean includeTaskCanceledExceptions)
+   at System.Threading.Tasks.Task`1.GetResultCore(Boolean waitCompletionNotification)
+   at Test.IT.DynamoDbStreamProcessor.Function.FunctionHandler(DynamoDBEvent dynamoEvent, ILambdaContext context) in /home/vsts/work/r1/a/_DataPipelineBuild/DataPipeline/Test.IT.DynamoDbStreamProcessor/Test.IT.DynamoDbStreamProcessor/Function.cs:line 54
+   at Amazon.Lambda.RuntimeSupport.HandlerWrapper.<>c__DisplayClass8_0.<GetHandlerWrapper>b__0(InvocationRequest invocation) in /src/Repo/Libraries/src/Amazon.Lambda.RuntimeSupport/Bootstrap/HandlerWrapper.cs:line 54
+   at Amazon.Lambda.RuntimeSupport.LambdaBootstrap.InvokeOnceAsync(CancellationToken cancellationToken) in /src/Repo/Libraries/src/Amazon.Lambda.RuntimeSupport/Bootstrap/LambdaBootstrap.cs:line 269
+"
+07:37.5,"2026-05-13T18:07:37.530Z	471cd934-89b7-4ae3-bb2a-c34e47803eba	info	One or more errors occurred. ( - The given key 'TrackingNo' was not present in the dictionary.)
+"
+07:22.4,"853657f6-1c26-45d2-a046-6facfc04f6f3 SummarizedLambdaMessage Received Error Response from  StatusCode 400 ResponseData duplicate close call {EmpId=M0000075492,CallId=Mh000001y5ntzm,Status=Closed,CVID=9841}
+"
+07:05.7,"2026-05-13T18:07:05.715Z	f8d78260-b74c-4241-b7ed-f76cffff5d0c	info	One or more errors occurred. ( - The given key 'TrackingNo' was not present in the dictionary.)
+"
+07:05.7,"2026-05-13T18:07:05.715Z	f8d78260-b74c-4241-b7ed-f76cffff5d0c	fail	System.AggregateException: One or more errors occurred. ( - The given key 'TrackingNo' was not present in the dictionary.)
+ ---> System.Exception:  - The given key 'TrackingNo' was not present in the dictionary.
+   at Test.IT.DynamoDbStreamProcessor.Implementation.SqsMessageSender.Send(Message message, ILambdaContext context) in /home/vsts/work/r1/a/_DataPipelineBuild/DataPipeline/Test.IT.DynamoDbStreamProcessor/Test.IT.DynamoDbStreamProcessor/Implementation/SqsMessageSender.cs:line 83
+   at Test.IT.DynamoDbStreamProcessor.Implementation.MessageManager.Transmit(Message message, ILambdaContext context) in /home/vsts/work/r1/a/_DataPipelineBuild/DataPipeline/Test.IT.DynamoDbStreamProcessor/Test.IT.DynamoDbStreamProcessor/Implementation/MessageManager.cs:line 20
+   --- End of inner exception stack trace ---
+   at System.Threading.Tasks.Task.ThrowIfExceptional(Boolean includeTaskCanceledExceptions)
+   at System.Threading.Tasks.Task`1.GetResultCore(Boolean waitCompletionNotification)
+   at Test.IT.DynamoDbStreamProcessor.Function.FunctionHandler(DynamoDBEvent dynamoEvent, ILambdaContext context) in /home/vsts/work/r1/a/_DataPipelineBuild/DataPipeline/Test.IT.DynamoDbStreamProcessor/Test.IT.DynamoDbStreamProcessor/Function.cs:line 54
+   at Amazon.Lambda.RuntimeSupport.HandlerWrapper.<>c__DisplayClass8_0.<GetHandlerWrapper>b__0(InvocationRequest invocation) in /src/Repo/Libraries/src/Amazon.Lambda.RuntimeSupport/Bootstrap/HandlerWrapper.cs:line 54
+   at Amazon.Lambda.RuntimeSupport.LambdaBootstrap.InvokeOnceAsync(CancellationToken cancellationToken) in /src/Repo/Libraries/src/Amazon.Lambda.RuntimeSupport/Bootstrap/LambdaBootstrap.cs:line 269
+"
+06:58.6,"2026-05-13T18:06:58.554Z	c194aaf1-8316-5f25-93f8-c88f3ce022f6	info	Error getting Sales order tracking table :No item(s) found in _SALES_ORDER_TRACKING_LOG table with Tracking No = .
+"
+06:57.8,"2026-05-13T18:06:57.832Z	28b23e6d-f007-52b3-b130-5c134ff8621f	info	Error getting Sales order tracking table :No item(s) found in _SALES_ORDER_TRACKING_LOG table with Tracking No = .
+"
+06:53.0,"64eb174d-f083-441d-a1f9-5334a9355879 SummarizedLambdaMessage Received Error Response from  StatusCode 400 ResponseData duplicate close call {EmpId=M0000062055,CallId=Mh000001x733rz,Status=Closed,CVID=8131}
+"
+06:51.6,"2026-05-13T18:06:51.611Z	96d69873-689c-5e53-b339-fa0dd77b3274	info	Error getting Sales order tracking table :No item(s) found in _SALES_ORDER_TRACKING_LOG table with Tracking No = .
+"
+06:49.8,"2026-05-13T18:06:49.829Z	471cd934-89b7-4ae3-bb2a-c34e47803eba	fail	System.AggregateException: One or more errors occurred. ( - The given key 'TrackingNo' was not present in the dictionary.)
+ ---> System.Exception:  - The given key 'TrackingNo' was not present in the dictionary.
+   at Test.IT.DynamoDbStreamProcessor.Implementation.SqsMessageSender.Send(Message message, ILambdaContext context) in /home/vsts/work/r1/a/_DataPipelineBuild/DataPipeline/Test.IT.DynamoDbStreamProcessor/Test.IT.DynamoDbStreamProcessor/Implementation/SqsMessageSender.cs:line 83
+   at Test.IT.DynamoDbStreamProcessor.Implementation.MessageManager.Transmit(Message message, ILambdaContext context) in /home/vsts/work/r1/a/_DataPipelineBuild/DataPipeline/Test.IT.DynamoDbStreamProcessor/Test.IT.DynamoDbStreamProcessor/Implementation/MessageManager.cs:line 20
+   --- End of inner exception stack trace ---
+   at System.Threading.Tasks.Task.ThrowIfExceptional(Boolean includeTaskCanceledExceptions)
+   at System.Threading.Tasks.Task`1.GetResultCore(Boolean waitCompletionNotification)
+   at Test.IT.DynamoDbStreamProcessor.Function.FunctionHandler(DynamoDBEvent dynamoEvent, ILambdaContext context) in /home/vsts/work/r1/a/_DataPipelineBuild/DataPipeline/Test.IT.DynamoDbStreamProcessor/Test.IT.DynamoDbStreamProcessor/Function.cs:line 54
+   at Amazon.Lambda.RuntimeSupport.HandlerWrapper.<>c__DisplayClass8_0.<GetHandlerWrapper>b__0(InvocationRequest invocation) in /src/Repo/Libraries/src/Amazon.Lambda.RuntimeSupport/Bootstrap/HandlerWrapper.cs:line 54
+   at Amazon.Lambda.RuntimeSupport.LambdaBootstrap.InvokeOnceAsync(CancellationToken cancellationToken) in /src/Repo/Libraries/src/Amazon.Lambda.RuntimeSupport/Bootstrap/LambdaBootstrap.cs:line 269
+"
+06:49.8,"2026-05-13T18:06:49.828Z	471cd934-89b7-4ae3-bb2a-c34e47803eba	info	One or more errors occurred. ( - The given key 'TrackingNo' was not present in the dictionary.)
+"
+06:44.0,"bbf72ae9-8e32-41f1-b1b4-f55e6ed226ab SummarizedLambdaMessage Received Error Response from  StatusCode 400 ResponseData duplicate close call {EmpId=M0000052779,CallId=M0180327275,Status=Closed,CVID=3824}
+"
+06:41.0,"2026-05-13T18:06:40.957Z	f6cc2e07-294c-58d8-9044-4c7996a2ec48	info	Error getting Sales order tracking table :ExpressionAttributeValues contains invalid key: Syntax error; key: "":v_Tracking No""
+"
+06:39.0,"2026-05-13T18:06:39 [TASK_MANAGER    ]E:  Stream component failed at subtask 0, component st_0_UTKEYWKDMFTTZYQARPCILNBDOSFW64YAR [1020101]  (subtask.c:1466)"
+06:39.0,2026-05-13T18:06:39 [SOURCE_CAPTURE  ]E:  Failure in starting (with TXN consistency...) [1020101]  (sqlserver_endpoint_capture.c:536)
+06:39.0,"2026-05-13T18:06:39 [TASK_MANAGER    ]I:  Task - MSK3XKEJ6O5BRLYYYCXDIH4VQP6DJNDBFWMYZIY is in ERROR state, updating starting status to AR_NOT_APPLICABLE  (repository.c:5483)"
+06:39.0,2026-05-13T18:06:39 [SOURCE_CAPTURE  ]E:  Error executing source loop [1020101]  (streamcomponent.c:1972)
+06:39.0,2026-05-13T18:06:39 [SOURCE_CAPTURE  ]E:  Failure validating initial LSN '0006e47f:000081cf' 'anywhere existance'. Found nowhere. [1020101]  (sqlserver_log_utils.c:9515)
