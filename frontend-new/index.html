@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Log Incident Analyzer Dashboard</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-icon">⚡</div>
+        <div>
+          <h1>Log Analyzer</h1>
+          <p>Incident Intelligence Dashboard</p>
+        </div>
+      </div>
+
+      <div class="panel">
+        <label for="apiBase">Backend API Base</label>
+        <input
+          id="apiBase"
+          type="text"
+          value="http://localhost:8000"
+          placeholder="http://localhost:8000"
+        />
+        <button id="checkHealthBtn" class="btn secondary">Check Backend</button>
+        <div id="healthStatus" class="status muted">Not checked</div>
+      </div>
+
+      <div class="panel">
+        <label for="scenarioSelect">Simulated Scenario</label>
+        <select id="scenarioSelect">
+          <option value="">Loading scenarios...</option>
+        </select>
+
+        <div class="checkbox-row">
+          <input id="useLlm" type="checkbox" />
+          <label for="useLlm">Use LLM refinement</label>
+        </div>
+
+        <button id="loadScenarioBtn" class="btn secondary">Load Logs Only</button>
+        <button id="analyzeScenarioBtn" class="btn primary">Analyze Scenario</button>
+      </div>
+
+      <div class="panel">
+        <label for="repoPath">Repo Path</label>
+        <input
+          id="repoPath"
+          type="text"
+          value="./sample_target_repo"
+          placeholder="./sample_target_repo"
+        />
+        <button id="analyzeCustomBtn" class="btn primary">Analyze Custom Logs</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <h2>AI Incident Management Dashboard</h2>
+          <p>
+            View incoming logs, extracted incident details, recommendations,
+            and raw analyzer output.
+          </p>
+        </div>
+
+        <div class="topbar-actions">
+          <button id="clearBtn" class="btn ghost">Clear</button>
+          <button id="copyRawBtn" class="btn ghost">Copy Raw JSON</button>
+        </div>
+      </header>
+
+      <section class="grid metrics-grid">
+        <div class="metric-card">
+          <span class="metric-label">Severity</span>
+          <strong id="metricSeverity">—</strong>
+        </div>
+        <div class="metric-card">
+          <span class="metric-label">Confidence</span>
+          <strong id="metricConfidence">—</strong>
+        </div>
+        <div class="metric-card">
+          <span class="metric-label">Classes</span>
+          <strong id="metricClasses">—</strong>
+        </div>
+        <div class="metric-card">
+          <span class="metric-label">Logs</span>
+          <strong id="metricLogs">—</strong>
+        </div>
+      </section>
+
+      <section class="tabs">
+        <button class="tab active" data-tab="logsTab">Logs</button>
+        <button class="tab" data-tab="summaryTab">Summary</button>
+        <button class="tab" data-tab="causesTab">Root Causes</button>
+        <button class="tab" data-tab="actionsTab">Actions</button>
+        <button class="tab" data-tab="repoTab">Repo Context</button>
+        <button class="tab" data-tab="customTab">Custom Input</button>
+        <button class="tab" data-tab="rawTab">Raw JSON</button>
+      </section>
+
+      <section id="logsTab" class="tab-content active">
+        <div class="section-header">
+          <h3>Error Logs</h3>
+          <span id="logsCount" class="pill">0 logs</span>
+        </div>
+        <div id="logsContainer" class="logs-container empty">
+          No logs loaded yet.
+        </div>
+      </section>
+
+      <section id="summaryTab" class="tab-content">
+        <div class="section-header">
+          <h3>Incident Summary</h3>
+        </div>
+
+        <div id="summaryContainer" class="cards-column">
+          <div class="empty-state">No analysis result yet.</div>
+        </div>
+      </section>
+
+      <section id="causesTab" class="tab-content">
+        <div class="section-header">
+          <h3>Suspected Root Causes</h3>
+        </div>
+        <div id="causesContainer" class="cards-column">
+          <div class="empty-state">No root causes yet.</div>
+        </div>
+      </section>
+
+      <section id="actionsTab" class="tab-content">
+        <div class="section-header">
+          <h3>Recommended Actions</h3>
+        </div>
+        <div id="actionsContainer" class="cards-column">
+          <div class="empty-state">No recommended actions yet.</div>
+        </div>
+      </section>
+
+      <section id="repoTab" class="tab-content">
+        <div class="section-header">
+          <h3>Repository Context</h3>
+        </div>
+        <div id="repoContainer" class="cards-column">
+          <div class="empty-state">No repo context loaded yet.</div>
+        </div>
+      </section>
+
+      <section id="customTab" class="tab-content">
+        <div class="section-header">
+          <h3>Custom Logs Input</h3>
+        </div>
+
+        <div class="help-box">
+          Paste either:
+          <ul>
+            <li>A JSON array of log objects</li>
+            <li>Plain newline-separated logs</li>
+          </ul>
+        </div>
+
+        <textarea id="customLogsInput" spellcheck="false" placeholder='[
+  {
+    "timestamp": "2026-06-06T10:00:01Z",
+    "service": "order-service",
+    "level": "ERROR",
+    "message": "Traceback..."
+  }
+]'></textarea>
+      </section>
+
+      <section id="rawTab" class="tab-content">
+        <div class="section-header">
+          <h3>Raw Analyzer Response</h3>
+        </div>
+        <pre id="rawJson" class="json-viewer">{}</pre>
+      </section>
+    </main>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
